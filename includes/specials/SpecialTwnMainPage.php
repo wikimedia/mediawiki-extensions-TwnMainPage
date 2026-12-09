@@ -493,11 +493,11 @@ HTML;
 
 	/**
 	 * Callback for CachedStat
-	 * @param ProjectHandler $handler
 	 * @return array
 	 */
-	public static function getTwnStats( ProjectHandler $handler ): array {
-		$projects = count( $handler->getProjects() );
+	public static function getTwnStats(): array {
+		// Created here: objects in job params can fail to unserialize
+		$projects = count( ( new ProjectHandler() )->getProjects() );
 		$translators = SiteStats::numberingroup( 'translator' );
 		$messages = count( Services::getInstance()->getMessageIndex()->getKeys() );
 		$languages = self::numberOfLanguages( 180 );
@@ -521,10 +521,9 @@ HTML;
 	private function twnStats(): string {
 		$stale = 60 * 60 * 6;
 		$expired = 60 * 60 * 24;
-		$handler = $this->getProjectHandler();
 
 		$statesCache = new CachedStat( 'twnstats', $stale, $expired,
-			[ 'SpecialTwnMainPage::getTwnStats', $handler ], 'allow miss' );
+			[ 'SpecialTwnMainPage::getTwnStats' ], 'allow miss' );
 		$stats = $statesCache->get();
 
 		$data = [

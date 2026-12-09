@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"ChiK"
+			"ChiK",
+			"Srf123"
 		]
 	},
-	"twnmp-mainpage": "ಮುಖ್ಯ ಪುಟ"
+	"twnmp-mainpage": "ಮುಖ್ಯ ಪುಟ",
+	"twnmp-logout": "ಲಾಗ್ ಔಟ್",
+	"twnmp-create-account-cancel": "ರದ್ದುಮಾಡಿ"
 }

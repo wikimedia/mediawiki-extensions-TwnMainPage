@@ -68,11 +68,13 @@
 				"ext.uls.interface",
 				"ext.uls.pt",
 				"mediawiki.Uri",
+				"mediawiki.jqueryMsg",
 				"mediawiki.language",
 				"mediawiki.util"
 			],
 			"messages": [
 				"percent",
+				"twn-mainpage-total-messages-in-language",
 				"twnmp-show-more-projects"
 			]
 		},

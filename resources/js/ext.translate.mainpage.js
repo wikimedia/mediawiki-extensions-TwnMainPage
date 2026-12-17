@@ -22,6 +22,27 @@
 	}
 
 	/**
+	 * Show the number of messages of a message group in its source language.
+	 *
+	 * @param {jQuery} $tile
+	 * @param {string} groupId
+	 * @param {string} language
+	 */
+	function showMessageCount( $tile, groupId, language ) {
+		const groupStats = ( mw.translate.languagestats[ language ] || [] )
+			.find( ( item ) => item.group === groupId );
+
+		if ( !groupStats ) {
+			return;
+		}
+
+		$tile.find( '.project-statstext' ).text(
+			mw.msg( 'twn-mainpage-total-messages-in-language',
+				mw.language.convertNumber( groupStats.total ) )
+		);
+	}
+
+	/**
 	 * Show the message group stats bars.
 	 *
 	 * @param {string} language
@@ -54,7 +75,13 @@
 					msggroupid = $tile.data( 'msggroupid' ),
 					sourceLanguage = $tile.data( 'lang' );
 
-				if ( !$statsbar.length || sourceLanguage === language ) {
+				if ( !$statsbar.length ) {
+					return;
+				}
+
+				// Nobody translates into the source language. Show the number of messages.
+				if ( sourceLanguage === language ) {
+					showMessageCount( $tile, msggroupid, language );
 					return;
 				}
 

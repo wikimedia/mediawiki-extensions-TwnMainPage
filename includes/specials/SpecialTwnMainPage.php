@@ -54,7 +54,7 @@ class SpecialTwnMainPage extends SpecialPage {
 				[
 					'name' => 'twnmp-stat-translators',
 					'stats' => $stats['translators'],
-					'url' => SpecialPage::getTitleFor( 'Activeusers' )->getLocalURL(),
+					'url' => Title::makeTitle( NS_MAIN, 'Map_of_translators' )->getLocalURL(),
 				],
 				[
 					'name' => 'twnmp-stat-messages',

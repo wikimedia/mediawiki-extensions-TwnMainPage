@@ -1,6 +1,5 @@
 <?php
 
-use MediaWiki\Extension\Translate\MessageGroupProcessing\MessageGroups;
 use MediaWiki\Extension\Translate\Services;
 use MediaWiki\Extension\Translate\Statistics\MessageGroupStats;
 use MediaWiki\Extension\Translate\TranslatorSandbox\TranslateSandbox;
@@ -706,9 +705,9 @@ HTML;
 		$languageCode = $this->getLanguage()->getCode();
 		$languageName = Utilities::getLanguageName( $languageCode, $languageCode );
 
-		$groupsSourceLanguage = MessageGroups::haveSingleSourceLanguage(
-			MessageGroups::getAllGroups()
-		);
+		// Most projects use the content language as the source language.
+		// Users do not translate into it. Show the translations in all languages.
+		$contentLanguageCode = $this->getConfig()->get( MainConfigNames::LanguageCode );
 
 		$link = Html::element( 'a', [
 			'href' => SpecialPage::getTitleFor( 'LanguageStats' )->getLocalURL(),
@@ -718,7 +717,7 @@ HTML;
 			$subtitleClass = 'for-sandbox';
 			$subtitle = '';
 			$rows = $this->getSandboxRows();
-		} elseif ( $groupsSourceLanguage === $languageCode ) {
+		} elseif ( $contentLanguageCode === $languageCode ) {
 			$subtitleClass = 'for-all-languages';
 			$subtitle = $this->msg( 'twnmp-your-translations-stats-all-languages' )->escaped();
 			$rows = $this->getTranslationStatsRows( '' );

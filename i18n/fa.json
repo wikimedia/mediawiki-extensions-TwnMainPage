@@ -10,7 +10,8 @@
 			"Jeeputer",
 			"Mjbmr",
 			"Omidh",
-			"Reza1615"
+			"Reza1615",
+			"LProfo"
 		]
 	},
 	"twnmp-desc": "صفحهٔ اصلی translatewiki.net فراهم می‌کند",
@@ -65,7 +66,7 @@
 	"twnmp-join-community-desc": "اگر یک توسعه‌دهندهٔ علاقه‌مند به مستندسازی ترجمه‌ها هستید، یا فقط سکوی ویکی‌ترجمه را دارید مرور می‌کنید، شما نیز خوش آمدید.",
 	"twnmp-join-community-reason": "چرا علاقه‌مند به پیوستن هستید؟",
 	"twnmp-create-account-cancel": "لغو",
-	"twnmp-join-community-info": "نمی‌توانید الان ترجمه اضافه کنید؟ با این وجود می‌توانید به ما بپیوندید.",
+	"twnmp-join-community-info": "اکنون نمی‌توانید برخی از ترجمه‌ها را ارسال کنید؟ هنوز می‌توانید عضو شوید.",
 	"twnmp-stats-number-k": "$1 هزار",
 	"twn-mainpage-total-messages-in-language": "{{PLURAL:$1|یک پیام|$1 پیام}}"
 }

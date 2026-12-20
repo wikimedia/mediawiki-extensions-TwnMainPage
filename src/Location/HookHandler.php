@@ -4,9 +4,9 @@ declare( strict_types = 1 );
 namespace Translatewiki\Location;
 
 use MediaWiki\Hook\ParserFirstCallInitHook;
+use MediaWiki\Parser\Parser;
 use MediaWiki\Title\MalformedTitleException;
 use MediaWiki\Title\TitleParser;
-use Parser;
 use Wikimedia\Rdbms\IConnectionProvider;
 
 /**

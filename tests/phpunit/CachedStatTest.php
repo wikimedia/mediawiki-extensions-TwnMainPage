@@ -2,6 +2,7 @@
 declare( strict_types = 1 );
 
 use MediaWiki\JobQueue\Exceptions\JobQueueReadOnlyError;
+use Wikimedia\ObjectCache\EmptyBagOStuff;
 
 /** @covers CachedStat */
 class CachedStatTest extends MediaWikiIntegrationTestCase {

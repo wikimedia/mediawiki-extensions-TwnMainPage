@@ -7,8 +7,10 @@
  * @license GPL-2.0-or-later
  */
 
+use MediaWiki\Deferred\DeferrableUpdate;
 use MediaWiki\JobQueue\Exceptions\JobQueueReadOnlyError;
 use MediaWiki\MediaWikiServices;
+use Wikimedia\ObjectCache\BagOStuff;
 
 /**
  * Simple wrapper over object cache that supports

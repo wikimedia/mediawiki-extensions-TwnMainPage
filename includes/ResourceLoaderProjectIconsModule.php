@@ -8,6 +8,7 @@
  */
 
 use MediaWiki\Extension\Translate\Utilities\Utilities;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\ResourceLoader\Context;
 use MediaWiki\ResourceLoader\Module;
 

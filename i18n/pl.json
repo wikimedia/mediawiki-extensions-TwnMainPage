@@ -35,7 +35,7 @@
 	"twnmp-translations-per-month": "{{PLURAL:$1|tłumaczenie|tłumaczenia|tłumaczeń}} miesięcznie",
 	"twnmp-translations-in-sandbox": "{{PLURAL:$1|Tłumaczenie|Tłumaczenia}}",
 	"twnmp-reviews-per-month": "{{PLURAL:$1|przegląd|przeglądy|przeglądów}} miesięcznie",
-	"twnmp-translations-translator-ranking": "{{PLURAL:$3|1=Jesteś jedyną osobą w rankingu tłumaczeń<br />na język $4|W rankingu tłumaczeń na język $4<br />{{GENDER:$1|zajmujesz}} miejsce $2 z $3}}",
+	"twnmp-translations-translator-ranking": "{{PLURAL:$3|1=Jesteś jedyną osobą w&nbsp;rankingu tłumaczeń na&nbsp;język&nbsp;$4|W&nbsp;rankingu tłumaczeń na&nbsp;język&nbsp;$4 {{GENDER:$1|zajmujesz}} miejsce&nbsp;$2&nbsp;z&nbsp;$3}}",
 	"twnmp-translations-translator-ranking-source": "{{PLURAL:$3|1=Jesteś {{GENDER:$1|jedynym tłumaczem|jedyną tłumaczką}} |Jesteś {{GENDER:$1|tłumaczem|tłumaczką}} o rankingu $2 z $3}}",
 	"twnmp-add-project": "Dodaj swój projekt open source do tłumaczenia",
 	"twnmp-sandboxed": "Należy wykonać {{PLURAL:$1|0=jakieś tłumaczenia|więcej tłumaczeń}}, aby dokończyć proces rejestracji.",
@@ -62,6 +62,6 @@
 	"twnmp-join-community-reason": "Dlaczego chcesz dołączyć?",
 	"twnmp-create-account-cancel": "Anuluj",
 	"twnmp-join-community-info": "Nie możesz dodać jakichś tłumaczeń? Możesz dołączyć do nas.",
-	"twnmp-stats-number-k": "<span style=\"white-space: nowrap;\">$1&nbsp;tys.</span>",
+	"twnmp-stats-number-k": "<span style=\"display: inline-block; max-width: 100%; white-space: nowrap; text-fit: shrink 80%;\">$1&nbsp;tys.</span>",
 	"twn-mainpage-total-messages-in-language": "{{PLURAL:$1|Jedna wiadomość|$1 wiadomości}}"
 }

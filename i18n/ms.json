@@ -59,6 +59,6 @@
 	"twnmp-join-community-reason": "Mengapakah anda berminat untuk menyertai?",
 	"twnmp-create-account-cancel": "Batalkan",
 	"twnmp-join-community-info": "Tidak dapat menghantar beberapa terjemahan sekarang? Anda masih boleh menyertai.",
-	"twnmp-stats-number-k": "$1 ribu",
+	"twnmp-stats-number-k": "$1k",
 	"twn-mainpage-total-messages-in-language": "{{PLURAL:$1|Satu mesej|$1 mesej}}"
 }

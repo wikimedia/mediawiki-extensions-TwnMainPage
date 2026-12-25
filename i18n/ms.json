@@ -11,7 +11,7 @@
 	"twnmp-stat-translators": "$1 {{PLURAL:$2|Penterjemah}}",
 	"twnmp-stat-projects": "$1 {{PLURAL:$2|Projek}}",
 	"twnmp-stat-languages": "$1 {{PLURAL:$2|Bahasa|Bahasa-bahasa}} aktif",
-	"twnmp-stat-messages": "$1 {{PLURAL:$2|Pesanan}} untuk diterjemah",
+	"twnmp-stat-messages": "$1 {{PLURAL:$2|Pesanan}} perlu diterjemah",
 	"twnmp-bannerwho": "Gambar $1",
 	"twnmp-show-more-projects": "Paparkan semua projek...",
 	"twnmp-brand-motto": "Komuniti penterjemahan sumber terbuka",
@@ -59,6 +59,6 @@
 	"twnmp-join-community-reason": "Mengapakah anda berminat untuk menyertai?",
 	"twnmp-create-account-cancel": "Batalkan",
 	"twnmp-join-community-info": "Tidak dapat menghantar beberapa terjemahan sekarang? Anda masih boleh menyertai.",
-	"twnmp-stats-number-k": "$1 ribu",
+	"twnmp-stats-number-k": "$1k",
 	"twn-mainpage-total-messages-in-language": "{{PLURAL:$1|Satu mesej|$1 mesej}}"
 }
